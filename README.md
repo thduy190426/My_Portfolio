@@ -16,7 +16,7 @@ Built as a **100% self-contained single-file web application** (`index.html`) wi
 - **Projects Showcase & Quick-View Modal**: Interactive overview for `BlogHub`, `InboxSystemManagement`, and `EduShare` with direct GitHub links and quick-view preview modal.
 - **Hands-On `WannaCry & MEMZ` Incident Recovery Lab**: Scroll-driven and interactive 3-phase recovery visualizer (`Threat Active` → `Isolate & Scan` → `System Restored`) with live bilingual telemetry logs, simulation replay, and attributed reference gallery lightbox.
 - **Interactive Developer Terminal (`#terminal`)**: Supports `Tab` autocomplete with ghost preview, `↑`/`↓` command history, animated `diagnose` stream, and live UI controls (`theme`, `lang`, `fx`, `sound`, `welcome`).
-- **Embedded Audio & Mute/Unmute Control**: Bundles the portfolio sound track inline with smooth volume fade-in/out, animated equalizer bars, first-gesture autoplay unlock, `localStorage` persistence (`vbt-sound`), and tab-visibility pause/resume.
+- **Embedded Audio & Mute/Unmute Control**: Bundles the portfolio sound track inline and enables sound by default on every visit (immediate autoplay where permitted by browser policy, with automatic first-interaction unlock fallback), featuring smooth volume fade-in/out, animated equalizer bars, per-session Mute/Unmute toggle, and tab-visibility pause/resume.
 - **Command Palette (`Ctrl+K` / `Cmd+K`)**: Diacritic-insensitive search across all sections plus quick actions (Sound, Replay Intro, Theme, Language, FX).
 
 ## Interactive Controls & Commands
